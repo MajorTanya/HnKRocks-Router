@@ -5,10 +5,10 @@
         "itty-router": "^5.0.24"
     },
     "devDependencies": {
-        "@types/node": "^24.19.2",
-        "prettier": "^3.9.10",
+        "@types/node": "^24.19.4",
+        "prettier": "^3.10.1",
         "typescript": "^7.0.2",
-        "wrangler": "^4.156.1"
+        "wrangler": "^4.169.0"
     },
     "private": true,
     "scripts": {
